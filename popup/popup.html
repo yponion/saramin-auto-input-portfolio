@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>saramin auto input portfolio</title>
+    <script src="./popup.js" type="module"></script>
+    <style>
+      body {
+        font-family: "Trebuchet MS", "Lucida Sans Unicode", sans-serif;
+        padding: 16px;
+        min-width: 220px;
+      }
+      h1 {
+        font-size: 16px;
+        margin: 0 0 12px 0;
+      }
+      .toggle {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      #status {
+        margin: 8px 0 0 0;
+        font-size: 12px;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>saramin auto input portfolio</h1>
+    <label class="toggle">
+      <input id="autoInputToggle" type="checkbox" />
+      <span>auto-input</span>
+    </label>
+    <p id="status"></p>
+  </body>
+</html>
