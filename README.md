@@ -1,4 +1,4 @@
-# [saramin-auto-input-portfolio](https://github.com/yp071704/saramin-auto-input-portfolio)
+# [saramin-auto-input-portfolio](https://github.com/yponion/saramin-auto-input-portfolio)
 
 ### 사람인 입사지원 포트폴리오 URL 자동 입력 확장
 
